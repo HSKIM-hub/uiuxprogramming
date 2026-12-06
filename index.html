@@ -26,7 +26,7 @@
         >
 
         <a class="sidebar-cta" href="#planner">
-          <span aria-hidden="true">+</span> 새 계획 만들기
+          <span aria-hidden="true">+</span> 새 훈련 설정
         </a>
 
         <button
@@ -140,6 +140,19 @@
             <li class="progress-item"><span>2</span> 조건</li>
             <li class="progress-item"><span>3</span> 확인</li>
           </ol>
+
+          <div class="draft-notice">
+            <p id="draft-status" role="status" aria-live="polite"></p>
+            <button
+              id="draft-discard"
+              class="button button-secondary"
+              type="button"
+              hidden
+            >
+              처음부터 입력하기
+            </button>
+          </div>
+
           <form id="plan-form" novalidate aria-busy="false">
             <div class="flow-step" data-step="1">
               <p class="step-kicker">STEP 01 / 화면</p>
