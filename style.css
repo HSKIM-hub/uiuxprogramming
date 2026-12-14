@@ -427,6 +427,13 @@ p {
 .progress-item.is-done {
   color: var(--ink);
 }
+.progress:has(.is-current) .progress-item.is-done {
+  cursor: pointer;
+}
+.progress:has(.is-current) .progress-item.is-done:hover {
+  color: var(--blue);
+  background: var(--surface-soft);
+}
 .flow-step {
   max-width: 750px;
   min-height: 470px;

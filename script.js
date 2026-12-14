@@ -326,6 +326,13 @@ document
 document
   .querySelector("#edit-options")
   .addEventListener("click", () => showStep(2));
+progressItems.forEach((item, index) => {
+  item.addEventListener("click", () => {
+    if (!item.classList.contains("is-done") || currentStep > 3 || isSubmitting)
+      return;
+    showStep(index + 1);
+  });
+});
 
 function wait(milliseconds) {
   return new Promise((resolve) => window.setTimeout(resolve, milliseconds));
